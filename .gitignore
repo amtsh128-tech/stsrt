@@ -1,0 +1,30 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# next.js
+.next
+out
+build
+next-env.d.ts
+
+# production
+dist
+
+# runtime data (JSON store for the local demo)
+data
+.data
+
+# env
+.env
+.env.local
+.env.*.local
+
+# misc
+.DS_Store
+*.pem
+.vercel
+*.tsbuildinfo
+coverage
+.arena
